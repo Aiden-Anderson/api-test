@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PokeTest.Tests/PokeTest.Tests.csproj" />
+  <Project Path="PokeTest/PokeTest.csproj" />
+</Solution>
